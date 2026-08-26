@@ -1,0 +1,29 @@
+[project]
+name = "blogboard"
+version = "0.1.0"
+description = "BlogBoard — a multi-agent blog generation pipeline built with LangGraph: autonomous tutorial writing, live AI-news research, and a validator quality gate publishing to Cloudflare R2."
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Arif Hussain" },
+]
+keywords = ["langgraph", "multi-agent", "llm", "blog", "automation", "groq"]
+dependencies = [
+    "boto3>=1.42.65",
+    "fastapi>=0.135.1",
+    "langchain-core>=1.2.16",
+    "langchain-groq>=1.1.2",
+    "langgraph>=1.0.10",
+    "openpyxl>=3.1.5",
+    "opik",
+    "pandas>=3.0.1",
+    "pydantic-settings>=2.13.1",
+    "python-dotenv>=1.2.1",
+    "sentry-sdk>=2.0.0",
+    "uvicorn>=0.41.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
